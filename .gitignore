@@ -1,0 +1,7 @@
+build/
+output/
+*.class
+debug.keystore
+*.iml
+.idea/
+.DS_Store
